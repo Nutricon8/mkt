@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Algo Patch</string>
+
+
+    <string name="read">Read</string>
+    <string name="unread">Unread</string>
+
+    <string name="App_Id">ca-app-pub-2583214494360788~3735632275</string>
+    <!--Ad Unit -->
+    <string name="Interstitial_Ad_Unit">ca-app-pub-2583214494360788/7163696579</string>
+    <string name="Banner_Ad_Unit">ca-app-pub-2583214494360788/4395978728</string>
+    <string name="Native_Ad_Unit">ca-app-pub-2583214494360788/6830570376</string>
+    <string name="app_open_ads_id">ca-app-pub-2583214494360788/5652244987</string>
+    <string name="Onesignal_Id">73be95e4-ad0e-4d38-aaaf-8546845eae43</string>
+</resources>

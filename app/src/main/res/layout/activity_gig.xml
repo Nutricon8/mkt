@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".GigActivity"
+    >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10dp">
+        <ImageView
+            android:id="@+id/imagePreview"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@mipmap/ic_launcher_foreground"
+            android:scaleType="centerInside"/>
+        <TextView
+            android:id="@+id/textTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Lorem Ipsum Dolo sit Amet orem Ipsum Dolo sit Amet"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginVertical="10dp">
+            <TextView
+                android:id="@+id/textRatings"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="4.8 (1253)"
+                android:gravity="center_vertical"
+                android:textSize="24sp"
+                android:layout_weight="1"
+                android:textStyle="bold"
+                android:drawablePadding="5dp"
+                android:drawableTint="#FABD07"
+                android:drawableStart="@drawable/baseline_star_24"/>
+            <TextView
+                android:id="@+id/textPrice"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="$249"
+                android:gravity="center"
+                android:textSize="24sp"
+                android:layout_weight="1"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_weight="1"
+                android:layout_marginVertical="10dp">
+                <ImageView
+                    android:id="@+id/btnBookmark"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:layout_weight="1"
+                    android:layout_marginHorizontal="10dp"
+                    android:src="@drawable/baseline_bookmark_24"
+                    />
+                <ImageView
+                    android:id="@+id/btnShare"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:layout_weight="1"
+                    android:layout_marginHorizontal="10dp"
+                    android:src="@drawable/baseline_share_24"/>
+            </LinearLayout>
+        <TextView
+            android:id="@+id/textFeatureOne"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="- Lorem Ipsum Dolo sit Amet orem Ipsum Dolo sit Amet"
+            android:textSize="18sp"
+            android:layout_marginVertical="5dp"
+            android:textStyle="italic" />
+        <TextView
+            android:id="@+id/textFeatureTwo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="- Lorem Ipsum Dolo sit Amet orem Ipsum Dolo sit Amet"
+            android:textSize="18sp"
+            android:layout_marginVertical="5dp"
+            android:textStyle="italic" />
+        <TextView
+            android:id="@+id/textFeatureThree"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="- Lorem Ipsum Dolo sit Amet orem Ipsum Dolo sit Amet"
+            android:textSize="18sp"
+            android:layout_marginVertical="5dp"
+            android:textStyle="italic" />
+
+        <TextView
+            android:id="@+id/btnCheckout"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="CONTINUE TO CHECKOUT"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:drawableTint="@color/white"
+            android:textColor="@color/white"
+            android:gravity="center"
+            android:padding="5dp"
+            android:layout_marginVertical="10dp"
+            android:background="@drawable/button_background_secondary"
+            android:drawableEnd="@drawable/baseline_arrow_forward_ios_24"
+            android:drawablePadding="10dp"/>
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    tools:context=".RegisterActivity">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:layout_margin="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="ACCOUNT SIGNUP"
+            android:textStyle="bold"
+            android:layout_marginBottom="50dp"
+            android:textSize="28sp"/>
+
+        <EditText
+            android:id="@+id/textUsername"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/input_background"
+            android:drawableEnd="@drawable/baseline_account_circle_24"
+            android:drawablePadding="10dp"
+            android:drawableTint="@color/purple_700"
+            android:ems="10"
+            android:hint="username"
+            android:inputType="textPersonName"
+            android:padding="5dp"
+            />
+
+        <EditText
+            android:id="@+id/textEmail"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/input_background"
+            android:drawableEnd="@drawable/baseline_email_24"
+            android:drawablePadding="10dp"
+            android:drawableTint="@color/purple_700"
+            android:ems="10"
+            android:hint="email"
+            android:inputType="textEmailAddress"
+            android:padding="5dp"
+            />
+
+        <EditText
+            android:id="@+id/textPassword"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/input_background"
+            android:drawableEnd="@drawable/baseline_visibility_off_24"
+            android:drawablePadding="10dp"
+            android:drawableTint="@color/purple_700"
+            android:ems="10"
+            android:hint="password"
+            android:inputType="textPassword"
+            android:padding="5dp"/>
+        <EditText
+            android:id="@+id/textRepeatPassword"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/input_background"
+            android:drawableEnd="@drawable/baseline_visibility_off_24"
+            android:drawablePadding="10dp"
+            android:drawableTint="@color/purple_700"
+            android:ems="10"
+            android:hint="repeat password"
+            android:inputType="textPassword"
+            android:padding="5dp"/>
+
+        <CheckBox
+            android:id="@+id/checkBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:checked="true"
+            android:text="By Clicking Register, you agree to our Terms and Conditions"
+            android:buttonTint="@color/purple_200"/>
+
+        <Button
+            android:id="@+id/btnRegister"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginTop="30dp"
+            android:text="Register"
+            android:layout_marginVertical="10dp"
+            android:drawableTint="@color/purple_700"
+            android:textColor="@color/purple_700"
+            android:backgroundTint="@color/white"
+            app:strokeColor="@color/purple_700"
+            app:strokeWidth="1dp"
+            android:drawableEnd="@drawable/baseline_arrow_forward_ios_24"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="20dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Already have an account?" />
+            <TextView
+                android:id="@+id/btnSignin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                android:padding="5dp"
+                android:text="SIGN IN"
+                android:textColor="@color/purple_700"/>
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>
